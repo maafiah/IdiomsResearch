@@ -321,6 +321,12 @@ Multiword Expressions (MWE 2008)](www.lrec-conf.org/proceedings/lrec2008/worksho
    **Languages of data:** English    
    **Data description:** 823 idioms (types) with 5170 sentence-pairs  containing those idioms or their literal paraphrases.
 
+- **<code style="color: green;">NCTTI</code>**   
+   **Article:**  Garcia, M., Kramer Vieira, T.,  Scarton, C., Idiart, M., and Villavicencio, A. (2021). Assessing the Representations of Idiomaticity in Vector Models with a Noun Compound Dataset Labeled at Type and Token Levels. [Proceedings of the ACL (ACL 2021)](https://aclanthology.org/2021.acl-long.212/).  
+   **Data:**  Available from [Github project](https://github.com/marcospln/nctti).    
+   **Languages of data:** English and Portuguese.      
+   **Data description:** 280 and 180 noun compounds (NCs) in English and Portuguese, with compositionality scores for expression type (canonical) and expression instance (token) in contexts.   
+
 - **<code style="color: green;">NCS</code>**   
    **Article:**  Garcia, M., Kramer Vieira, T.,  Scarton, C., Idiart, M., and Villavicencio, A. (2021). Probing for idiomaticity in vector space models. [Proceedings of the 16th EACL (EACL2021)](https://aclanthology.org/2021.eacl-main.310/).  
    **Data:**  Available from [Github project](https://github.com/marcospln/noun_compound_senses).    
